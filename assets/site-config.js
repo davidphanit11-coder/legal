@@ -9,7 +9,6 @@ window.SITE = {
     email: "david.phanit11@gmail.com",
     website: "https://davidphanit11-coder.github.io/legal/", // để "" thì ẩn dòng Website
     address: "",                            // để "" thì ẩn dòng địa chỉ
-    governingLaw: "the laws of Vietnam",
   },
   privacyUpdated: "December 7, 2026",
   termsUpdated: "December 7, 2026",
