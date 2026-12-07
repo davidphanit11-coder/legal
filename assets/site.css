@@ -1,0 +1,82 @@
+:root {
+  --bg: #F6F8F7;
+  --surface: #FFFFFF;
+  --surface-raised: #EEF2F0;
+  --text: #121816;
+  --text-dim: #56625C;
+  --accent: #0F6E36;
+  --line: #DFE6E2;
+  --todo: #FFE98A;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0B0F0D;
+    --surface: #141A17;
+    --surface-raised: #1B2420;
+    --text: #E9EFEC;
+    --text-dim: #9BA9A2;
+    --accent: #3DD775;
+    --line: #232D28;
+    --todo: #6B5800;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.65 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+.wrap { max-width: 760px; margin: 0 auto; padding: 20px 20px 64px; }
+
+header.top {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px;
+  padding-bottom: 16px; margin-bottom: 20px; border-bottom: 1px solid var(--line);
+}
+.brand { font-weight: 700; font-size: 17px; color: var(--text); text-decoration: none; }
+nav.pages { display: flex; gap: 18px; font-size: 15px; }
+nav.pages a { color: var(--text-dim); text-decoration: none; }
+nav.pages a[aria-current="page"] { color: var(--accent); font-weight: 600; }
+
+h1 { font-size: 32px; line-height: 1.2; margin: 8px 0 6px; }
+h2 { font-size: 21px; margin: 36px 0 8px; }
+h3 { font-size: 17px; margin: 22px 0 4px; }
+p, ul { margin: 0 0 14px; }
+ul { padding-left: 22px; }
+li { margin-bottom: 6px; }
+a { color: var(--accent); }
+.meta { color: var(--text-dim); font-size: 14px; margin-bottom: 20px; }
+
+.card {
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: 16px; padding: 18px 20px; margin: 16px 0;
+}
+.card h2 { margin-top: 0; }
+
+.summary {
+  background: var(--surface-raised); border-left: 4px solid var(--accent);
+  border-radius: 10px; padding: 12px 16px; margin: 14px 0;
+}
+
+
+details { border-bottom: 1px solid var(--line); padding: 12px 0; }
+details summary { cursor: pointer; font-weight: 600; }
+details[open] summary { margin-bottom: 8px; }
+
+.btn {
+  display: inline-block; background: var(--accent); color: #fff; text-decoration: none;
+  font-weight: 600; padding: 10px 20px; border-radius: 999px;
+}
+@media (prefers-color-scheme: dark) { .btn { color: #0B0F0D; } }
+
+/* Chỗ còn trống trong site-config.js: phải hết trước khi public. */
+.todo { background: var(--todo); color: var(--text); border-radius: 4px; padding: 0 4px; }
+
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--text-dim); font-size: 13px; }
+footer a { color: var(--text-dim); }
